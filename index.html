@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Blog App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Simple Blog App</h2>
+
+<!-- Signup -->
+<div id="signupBox">
+  <h3>Signup</h3>
+  <input type="text" id="signupUsername" placeholder="Username">
+  <input type="password" id="signupPassword" placeholder="Password">
+  <button onclick="signup()">Signup</button>
+  <p id="signupMsg"></p>
+</div>
+
+<!-- Login -->
+<div id="loginBox">
+  <h3>Login</h3>
+  <input type="text" id="loginUsername" placeholder="Username">
+  <input type="password" id="loginPassword" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="loginMsg"></p>
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard" class="hidden">
+  <h3>Welcome, <span id="currentUser"></span></h3>
+  <button onclick="logout()">Logout</button>
+
+  <hr>
+
+  <h4>Create Post</h4>
+  <input type="text" id="postTitle" placeholder="Post Title">
+  <textarea id="postContent" placeholder="Post Content"></textarea>
+  <button onclick="addPost()">Add Post</button>
+
+  <hr>
+
+  <h4>Your Posts</h4>
+  <div id="posts"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
